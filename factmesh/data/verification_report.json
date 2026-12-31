@@ -1,0 +1,113 @@
+{
+    "report_id": "FACTMESH-REPORT-001",
+    "generated_at": "2026-12-31T15:14:46.383079+00:00",
+    "company": "NovaTech",
+    "product": "NovaBuds Pro",
+    "summary": {
+        "total_findings": 11,
+        "supported": 10,
+        "conflicts": 1,
+        "unverified": 0
+    },
+    "findings": [
+        {
+            "document_id": "product_brochure",
+            "document_name": "product_brochure.txt",
+            "claim": "Up to 50 hours of total battery life",
+            "category": "battery",
+            "status": "conflict",
+            "fact_id": "FACT-002",
+            "explanation": "Claim says 50 hours, but the approved maximum is 40 hours."
+        },
+        {
+            "document_id": "product_brochure",
+            "document_name": "product_brochure.txt",
+            "claim": "- IPX4 water resistance",
+            "category": "water_resistance",
+            "status": "supported",
+            "fact_id": "FACT-005",
+            "explanation": "Claim is consistent with the approved IPX4 rating."
+        },
+        {
+            "document_id": "product_brochure",
+            "document_name": "product_brochure.txt",
+            "claim": "Active Noise Cancellation (ANC)",
+            "category": "feature",
+            "status": "supported",
+            "fact_id": "FACT-003",
+            "explanation": "Active Noise Cancellation is an approved product feature."
+        },
+        {
+            "document_id": "product_brochure",
+            "document_name": "product_brochure.txt",
+            "claim": "USB Type-C charging",
+            "category": "connectivity",
+            "status": "supported",
+            "fact_id": "FACT-004",
+            "explanation": "USB Type-C is an approved product specification."
+        },
+        {
+            "document_id": "social_media_ad",
+            "document_name": "social_media_ad.txt",
+            "claim": "3-year manufacturer warranty",
+            "category": "warranty",
+            "status": "supported",
+            "fact_id": "FACT-001",
+            "explanation": "Warranty duration matches the approved fact."
+        },
+        {
+            "document_id": "social_media_ad",
+            "document_name": "social_media_ad.txt",
+            "claim": "up to 40 hours of battery life",
+            "category": "battery",
+            "status": "supported",
+            "fact_id": "FACT-002",
+            "explanation": "Battery-life claim matches the approved maximum."
+        },
+        {
+            "document_id": "social_media_ad",
+            "document_name": "social_media_ad.txt",
+            "claim": "USB Type-C charging",
+            "category": "connectivity",
+            "status": "supported",
+            "fact_id": "FACT-004",
+            "explanation": "USB Type-C is an approved product specification."
+        },
+        {
+            "document_id": "website_copy",
+            "document_name": "website_copy.txt",
+            "claim": "3-year manufacturer warranty",
+            "category": "warranty",
+            "status": "supported",
+            "fact_id": "FACT-001",
+            "explanation": "Warranty duration matches the approved fact."
+        },
+        {
+            "document_id": "website_copy",
+            "document_name": "website_copy.txt",
+            "claim": "up to 40 hours of battery life",
+            "category": "battery",
+            "status": "supported",
+            "fact_id": "FACT-002",
+            "explanation": "Battery-life claim matches the approved maximum."
+        },
+        {
+            "document_id": "website_copy",
+            "document_name": "website_copy.txt",
+            "claim": "The earbuds have an IPX4 water-resistance rating",
+            "category": "water_resistance",
+            "status": "supported",
+            "fact_id": "FACT-005",
+            "explanation": "Claim is consistent with the approved IPX4 rating."
+        },
+        {
+            "document_id": "website_copy",
+            "document_name": "website_copy.txt",
+            "claim": "Active Noise Cancellation",
+            "category": "feature",
+            "status": "supported",
+            "fact_id": "FACT-003",
+            "explanation": "Active Noise Cancellation is an approved product feature."
+        }
+    ]
+}

@@ -1,0 +1,22 @@
+{
+    "company": "NovaTech",
+    "product": "NovaBuds Pro",
+    "fact_versions": [
+        {
+            "fact_id": "FACT-001",
+            "version": 1,
+            "statement": "The NovaBuds Pro comes with a 2-year manufacturer warranty.",
+            "status": "superseded",
+            "source_document": "approved_product_brief.txt",
+            "effective_date": "2026-12-01"
+        },
+        {
+            "fact_id": "FACT-001",
+            "version": 2,
+            "statement": "The NovaBuds Pro comes with a 3-year manufacturer warranty.",
+            "status": "approved",
+            "source_document": "approved_product_brief_v2.md",
+            "effective_date": "2026-12-26"
+        }
+    ]
+}

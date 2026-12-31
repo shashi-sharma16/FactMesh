@@ -1,3 +1,6 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
 [project]
 name = "irys-stateful-swarms"
 version = "0.1.0"
@@ -23,10 +26,19 @@ dependencies = [
     # Testing
     "pytest>=8.0.0",
     # MCP server
-    "mcp>=1.0.0",
+    "mcp>=1.0.0,<2.0.0",
 ]
 
 [project.scripts]
 irys = "src.cli:main"
 irys-stateful-swarms = "src.cli:main"
 irys-state = "src.mcp_server:main"
+
+[tool.setuptools]
+packages = [
+    "src",
+    "src.ingestion",
+    "src.loop",
+    "src.providers",
+    "src.swarm"
+]

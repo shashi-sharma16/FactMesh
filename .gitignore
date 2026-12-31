@@ -56,3 +56,14 @@ docs/internal/
 # Experiment logs are internal-only
 experiments/EXPERIMENTS.md
 experiments/ledger.jsonl
+
+# FactMesh local environment and backups
+.env.*
+!*.env.example
+*_backup.*
+*_pretest.*
+
+
+# Local FactMesh state
+*_local.*
+factmesh/data/blackboard_config.json

@@ -1,0 +1,44 @@
+{
+    "company": "NovaTech",
+    "product": "NovaBuds Pro",
+    "source_document": "NT-PRODUCT-001",
+    "document_version": "2.0",
+    "effective_date": "2026-12-26",
+    "facts": [
+        {
+            "fact_id": "FACT-001",
+            "statement": "The NovaBuds Pro comes with a 3-year manufacturer warranty.",
+            "category": "warranty",
+            "version": 2,
+            "status": "approved"
+        },
+        {
+            "fact_id": "FACT-002",
+            "statement": "The NovaBuds Pro provides up to 40 hours of total battery life with its charging case.",
+            "category": "battery",
+            "version": 1,
+            "status": "approved"
+        },
+        {
+            "fact_id": "FACT-003",
+            "statement": "The NovaBuds Pro supports Active Noise Cancellation (ANC).",
+            "category": "feature",
+            "version": 1,
+            "status": "approved"
+        },
+        {
+            "fact_id": "FACT-004",
+            "statement": "The NovaBuds Pro uses a USB Type-C charging port.",
+            "category": "connectivity",
+            "version": 1,
+            "status": "approved"
+        },
+        {
+            "fact_id": "FACT-005",
+            "statement": "The NovaBuds Pro has an IPX4 water-resistance rating.",
+            "category": "water_resistance",
+            "version": 1,
+            "status": "approved"
+        }
+    ]
+}
